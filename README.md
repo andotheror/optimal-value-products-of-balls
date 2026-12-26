@@ -1,6 +1,8 @@
 # Estimating the Optimal Value over Products of Euclidean Balls
 
-How hard is it to estimate the optimal objective value over a Cartesian product of Euclidean balls? We estimate the sum of block norms using noisy linear queries. The number and sizes of the blocks determine how much bias can be traded for variance. Sharp bounds distinguish adaptive measurements, randomized measurements fixed in advance, and deterministic designs.
+How many noisy linear measurements are needed to estimate the best attainable value over a Cartesian product of Euclidean balls?
+
+This optimal value estimation problem is equivalent to estimating a sum of Euclidean norms. We characterize the fixed-confidence sample complexity for arbitrary block sizes and show that two rounds of parallel measurements suffice. For equally sized blocks, the rate changes when the block dimension reaches the logarithm of the number of blocks. Matching bounds for randomized and deterministic designs fixed in advance separate the benefits of randomization and adaptivity. The estimator uses Gaussian probes to turn each block norm into a variance parameter and treats small and large norms separately.
 
 Keywords: linear bandits, optimal value estimation, products of balls, adaptive sensing
 
