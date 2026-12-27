@@ -6,4 +6,6 @@ This optimal value estimation problem is equivalent to estimating a sum of Eucli
 
 Keywords: linear bandits, optimal value estimation, products of balls, adaptive sensing
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html) | [DOI](https://doi.org/10.5281/zenodo.25617292)
+[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/estimating-the-optimal-value-over-products-of-euclidean-balls.html) | [DOI](https://doi.org/10.5281/zenodo.25687813)
+
+The [first release](main_old_2026-12-24.pdf) of December 24, 2026 remains available ([DOI](https://doi.org/10.5281/zenodo.25617292)).
